@@ -1,5 +1,8 @@
 TextStats: changes log
 
+Version 2.0.2:
+• Updated the method of retrieving of the release version
+
 Version 2.0.1:
 • Android: the app targets API 37 / .NET 11 now;
 • Internal assemblies have been updated
